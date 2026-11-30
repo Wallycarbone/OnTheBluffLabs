@@ -78,7 +78,6 @@ import mooseSnowImage from "@assets/Moose_Portrait_1784057979377.png";
 import booAkadiaButterflyImage from "@assets/boo-akadia-ms-butterfly.webp";
 import booAkadiaWildflowerImage from "@assets/boo-akadia-ms-wildflower.webp";
 import honeyDodgerBlingBonesImage from "@assets/honey-dodger-mr-bling-bones.webp";
-import honeyDodgerRippleCreekImage from "@assets/honey-dodger-ms-ripple-creek.webp";
 import honeyDodgerFlagsImage from "@assets/honey-dodger-mr-flags.webp";
 
 // Moon & Foxxy additional puppy images for gallery
@@ -307,7 +306,6 @@ export default function Puppies() {
 
   const honeyDodgerPuppyImages = [
     { image: honeyDodgerBlingBonesImage, name: "Mr. Bling Bones" },
-    { image: honeyDodgerRippleCreekImage, name: "Ms. Ripple Creek" },
     { image: honeyDodgerFlagsImage, name: "Mr. Flags" }
   ];
 
