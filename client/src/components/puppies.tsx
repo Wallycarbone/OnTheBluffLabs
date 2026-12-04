@@ -79,6 +79,7 @@ import booAkadiaButterflyImage from "@assets/boo-akadia-ms-butterfly.webp";
 import booAkadiaWildflowerImage from "@assets/boo-akadia-ms-wildflower.webp";
 import honeyDodgerBlingBonesImage from "@assets/honey-dodger-mr-bling-bones.webp";
 import honeyDodgerFlagsImage from "@assets/honey-dodger-mr-flags.webp";
+import booPiperMuddyPawsImage from "@assets/boo-piper-mr-muddy-paws.webp";
 
 // Moon & Foxxy additional puppy images for gallery
 import moonFoxxyPuppy1 from "@assets/4_1762638824978.png";
@@ -309,6 +310,10 @@ export default function Puppies() {
     { image: honeyDodgerFlagsImage, name: "Mr. Flags" }
   ];
 
+  const booPiperPuppyImages = [
+    { image: booPiperMuddyPawsImage, name: "Mr. Muddy Paws" }
+  ];
+
   const allLitters = [
     {
       name: "Honey & Dodger",
@@ -362,6 +367,7 @@ export default function Puppies() {
       readyDate: "TBD",
       image: booRadleyImage,
       image2: piperImage,
+      puppyImages: booPiperPuppyImages,
       status: "Ready",
       description: "Birth Date: October 8, 2026"
     },
