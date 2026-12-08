@@ -79,6 +79,7 @@ import booAkadiaButterflyImage from "@assets/boo-akadia-ms-butterfly.webp";
 import booAkadiaWildflowerImage from "@assets/boo-akadia-ms-wildflower.webp";
 import honeyDodgerBlingBonesImage from "@assets/honey-dodger-mr-bling-bones.webp";
 import honeyDodgerFlagsImage from "@assets/honey-dodger-mr-flags.webp";
+import honeyDodgerApplePieImage from "@assets/honey-dodger-ms-apple-pie.webp";
 import booPiperMuddyPawsImage from "@assets/boo-piper-mr-muddy-paws.webp";
 import judgeNancyPetuniasImage from "@assets/judge-nancy-ms-petunias.webp";
 
@@ -308,7 +309,8 @@ export default function Puppies() {
 
   const honeyDodgerPuppyImages = [
     { image: honeyDodgerBlingBonesImage, name: "Mr. Bling Bones" },
-    { image: honeyDodgerFlagsImage, name: "Mr. Flags" }
+    { image: honeyDodgerFlagsImage, name: "Mr. Flags" },
+    { image: honeyDodgerApplePieImage, name: "Ms. Apple Pie" }
   ];
 
   const booPiperPuppyImages = [
