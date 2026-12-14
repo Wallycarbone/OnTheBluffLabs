@@ -1962,6 +1962,49 @@ export default function BreedingDogs() {
       },
     };
 
+    pedigrees["Felicity"] = {
+      name: "Felicity",
+      formalName: "On The Bluff's Felicity",
+      titles: [],
+      image: felicityImage,
+      sire: {
+        name: "On The Bluff's Holden Morrisey Caulfield",
+        titles: [],
+        image: newHoldenImage,
+        sire: {
+          name: "Belquest Conclusion On The Bluff's Tristan (\"Tristan\")",
+          titles: [],
+          sire: { name: "Belquest Conclusion Stolichnaya (\"Stoli\")", titles: [], image: stoliImage },
+          dam: { name: "Belquest Conclusion Seminary Old Time Rock & Roll", titles: [] },
+        },
+        dam: {
+          name: "Endless Mt On The Bluff's Franny Glass (\"Franny\")",
+          titles: [],
+          image: frannyGlassImage,
+          sire: { name: "Endless Mt Shines Like Sterling (\"Sterling\")", titles: ["CH"], image: sterlingImage },
+          dam: { name: "Endless Mt's Gertrude Hawk", titles: [] },
+        },
+      },
+      dam: {
+        name: "On The Bluff's Becky Thatcher",
+        titles: [],
+        image: beckyImage,
+        sire: {
+          name: "Scarfone's Mark Twain",
+          titles: [],
+          image: markTwainImage,
+          sire: { name: "Valhalla's One Little Victory", titles: ["JH"] },
+          dam: { name: "Bateshaus Stop To Smell The Roses", titles: [] },
+        },
+        dam: {
+          name: "On The Bluff's Siddhartha's Kamala",
+          titles: [],
+          sire: { name: "On The Bluff's Durangoson", titles: [] },
+          dam: { name: "Dreaming Tree Merida The Brave", titles: [] },
+        },
+      },
+    };
+
     return pedigrees[dogName] || null;
   };
 
@@ -2202,7 +2245,6 @@ export default function BreedingDogs() {
       color: "Black",
       age: "Breeding Female",
       image: felicityImage,
-      hasPedigree: false,
       description: "Felicity is a striking black dame with a glossy coat, warm expressive eyes, and classic English Labrador structure. Poised and affectionate by nature, she combines a calm, devoted temperament with substantial build and produces confident, loving puppies.",
     },
   ];
@@ -2579,6 +2621,24 @@ export default function BreedingDogs() {
                     }}
                   >
                     Lubberline's Martingale
+                  </button>
+                </p>
+              </div>
+            ) : dog.name === "Felicity" ? (
+              <div className="text-center">
+                <p className="text-sm text-warm-gray leading-relaxed">
+                  Descended from Grand Champion and Canine Good Citizen <button
+                    type="button"
+                    className="text-golden underline hover:text-golden/80 font-medium"
+                    onClick={() => {
+                      setSelectedImage({
+                        src: flyUnderRadarImage,
+                        name: "Willcare To Fly Under The Radar"
+                      });
+                      setIsImagePopupOpen(true);
+                    }}
+                  >
+                    Willcare To Fly Under The Radar
                   </button>
                 </p>
               </div>
