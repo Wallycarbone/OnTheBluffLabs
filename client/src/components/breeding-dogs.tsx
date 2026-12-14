@@ -99,6 +99,7 @@ import genlyPedigreeImage from "@assets/genly_pedigree.png";
 import nancyDrewImage from "@assets/nancy-drew-portrait.webp";
 import nancyDrewPedigreeImage from "@assets/0_Nancy_Drew_Pedigree_1791930528916.jpg";
 import pennyImage from "@assets/penny-portrait.webp";
+import pennyPedigreeImage from "@assets/penny-pedigree.webp";
 import aubreyImage from "@assets/Aubrey_1776197501201.png";
 import aubreyOfficialPedigreeImage from "@assets/Aubrey's_pedigree_1776197573598.png";
 import honeyOfficialPedigreeImage from "@assets/Honey's_Pedigree_1772305988592.png";
@@ -1917,6 +1918,49 @@ export default function BreedingDogs() {
       },
     };
 
+    pedigrees["Penny"] = {
+      name: "Penny",
+      formalName: "On The Bluff's Penny Lane",
+      titles: [],
+      image: pennyImage,
+      sire: {
+        name: "On The Bluff's Mr. Boo Radley",
+        titles: [],
+        image: booRadleyImage,
+        sire: {
+          name: "Heartlands Storm Trooper",
+          titles: [],
+          image: stormTrooperImage,
+          sire: { name: "Heartlands Storm Charger", titles: [], image: stormChargerImage },
+          dam: { name: "Heartlands Sienna", titles: [] },
+        },
+        dam: {
+          name: "Heartlands Lunar Eclipse",
+          titles: [],
+          sire: { name: "Heartlands Cash", titles: [] },
+          dam: { name: "Heartland's Haley's Comet", titles: [] },
+        },
+      },
+      dam: {
+        name: "On The Bluff's Aunt Polly",
+        titles: [],
+        image: auntPollyImage,
+        sire: {
+          name: "Scarfone's Mark Twain",
+          titles: [],
+          image: markTwainImage,
+          sire: { name: "Valhalla's One Little Victory", titles: ["JH"] },
+          dam: { name: "Bateshaus Stop To Smell The Roses", titles: [] },
+        },
+        dam: {
+          name: "Dreaming Tree Sweet Caroline",
+          titles: [],
+          sire: { name: "On The Bluff's Atticus Finch", titles: [], image: atticusFinchImage },
+          dam: { name: "Dreaming Tree Aeofe Heffalump", titles: [] },
+        },
+      },
+    };
+
     return pedigrees[dogName] || null;
   };
 
@@ -2142,12 +2186,12 @@ export default function BreedingDogs() {
     },
     {
       name: "Penny",
-      formalName: "On The Bluff's Penny",
+      formalName: "On The Bluff's Penny Lane",
       gender: "Female",
       color: "Yellow",
       age: "Breeding Female",
       image: pennyImage,
-      hasPedigree: false,
+      pedigreeImage: pennyPedigreeImage,
       description: "Penny is a sweet yellow dame with a warm, gentle expression and an affectionate, loving nature. Devoted and people-focused by temperament, she brings a calm, caring presence to every moment and passes her tender, loving personality on to her puppies.",
     },
   ];
@@ -2507,6 +2551,36 @@ export default function BreedingDogs() {
                   >
                     Farnfield Topo Gigio
                   </button>
+                </p>
+              </div>
+            ) : dog.name === "Penny" ? (
+              <div className="text-center">
+                <p className="text-sm text-warm-gray leading-relaxed">
+                  Daughter of <button
+                    type="button"
+                    className="text-golden underline hover:text-golden/80 font-medium"
+                    onClick={() => {
+                      setSelectedImage({
+                        src: booRadleyImage,
+                        name: "On The Bluff's Mr. Boo Radley"
+                      });
+                      setIsImagePopupOpen(true);
+                    }}
+                  >
+                    Boo Radley
+                  </button> and <button
+                    type="button"
+                    className="text-golden underline hover:text-golden/80 font-medium"
+                    onClick={() => {
+                      setSelectedImage({
+                        src: auntPollyImage,
+                        name: "On The Bluff's Aunt Polly"
+                      });
+                      setIsImagePopupOpen(true);
+                    }}
+                  >
+                    Aunt Polly
+                  </button>, with Mark Twain and Heartlands Storm Trooper lineage
                 </p>
               </div>
             ) : dog.name === "Genly" ? (
