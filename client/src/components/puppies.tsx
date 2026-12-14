@@ -81,6 +81,8 @@ import honeyDodgerBlingBonesImage from "@assets/honey-dodger-mr-bling-bones.webp
 import honeyDodgerFlagsImage from "@assets/honey-dodger-mr-flags.webp";
 import honeyDodgerZeusImage from "@assets/honey-dodger-zeus.webp";
 import booPiperMuddyPawsImage from "@assets/boo-piper-mr-muddy-paws.webp";
+import booPiperPeachImage from "@assets/boo-piper-peach.webp";
+import booPiperStellaImage from "@assets/boo-piper-stella.webp";
 import judgeNancyPetuniasImage from "@assets/judge-nancy-ms-petunias.webp";
 
 // Moon & Foxxy additional puppy images for gallery
@@ -314,11 +316,13 @@ export default function Puppies() {
   ];
 
   const booPiperPuppyImages = [
-    { image: booPiperMuddyPawsImage, name: "Mr. Muddy Paws" }
+    { image: booPiperPeachImage, name: "Peach" },
+    { image: booPiperMuddyPawsImage, name: "Benji" },
+    { image: booPiperStellaImage, name: "Stella" }
   ];
 
   const judgeNancyPuppyImages = [
-    { image: judgeNancyPetuniasImage, name: "Ms. Petunias" }
+    { image: judgeNancyPetuniasImage, name: "Holly" }
   ];
 
   const allLitters = [
