@@ -305,8 +305,8 @@ export default function Puppies() {
   ];
 
   const booAkadiaPuppyImages = [
-    { image: booAkadiaButterflyImage, name: "Mia" },
-    { image: booAkadiaWildflowerImage, name: "Ellie" }
+    { image: booAkadiaButterflyImage, name: "Mia, Bachelor's Degree" },
+    { image: booAkadiaWildflowerImage, name: "Ellie, Bachelor's Degree" }
   ];
 
   const honeyDodgerPuppyImages = [
@@ -341,26 +341,12 @@ export default function Puppies() {
       description: "Birth Date: October 3, 2026"
     },
     {
-      name: "Boo Radley & Queen Boudica",
-      sire: "Boo Radley",
-      dam: "Queen Boudica",
-      birthDate: "August 7, 2025",
-      puppiesCount: "TBD",
-      available: "Yellow Male with Master's Degree",
-      readyDate: "October 2025",
-      image: booRadleyImage,
-      image2: queenBoudicaImage,
-      puppyImages: booQueenPuppyImages,
-      status: "Upcoming",
-      description: "Born August 7, 2025"
-    },
-    {
       name: "Boo Radley & Akadia",
       sire: "Boo Radley",
       dam: "Akadia",
       birthDate: "September 13, 2026",
       puppiesCount: "TBD",
-      available: "Yellow Females",
+      available: "Yellow Females with Bachelor's Degree",
       readyDate: "November 2026",
       image: booRadleyImage,
       image2: akadiaImage,
@@ -518,8 +504,112 @@ export default function Puppies() {
           </div>
         </div>
 
-        {/* Current Litters Section */}
+        {/* Upcoming & Select Litters Sections */}
         <div className="max-w-6xl mx-auto px-4 py-12">
+          {/* Upcoming Litters Section */}
+          <div className="mb-16">
+            <div className="text-center mb-8">
+              <h2 className="text-4xl md:text-5xl font-oswald font-normal tracking-wide" style={{color: '#11100f'}}>
+                UPCOMING LITTERS
+              </h2>
+              <p className="text-lg font-source-sans mt-6 max-w-4xl mx-auto" style={{color: '#4b4b4b'}}>
+                These litters are expected soon. Join our wait list to be notified when puppies become available.
+              </p>
+            </div>
+
+            {upcomingLitters.length > 0 ? (
+              <div className="grid grid-cols-1 lg:grid-cols-1 gap-8 mb-12">
+                {upcomingLitters.map((litter, index) => (
+                  <Card key={index} className="overflow-hidden">
+                    <CardContent className="p-8">
+                      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                        {/* First Photo */}
+                        <div className="flex justify-center">
+                          <img loading="lazy" 
+                            src={litter.image}
+                            alt={`${litter.sire} - sire`}
+                            className="w-full aspect-square object-cover rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
+                            onClick={() => openImagePopup({src: litter.image, name: litter.sire})}
+                          />
+                        </div>
+
+                        {/* Info in Middle */}
+                        <div className="text-center md:text-left px-2 h-full flex flex-col justify-between">
+                          <div className="space-y-3">
+                            <div className="space-y-2">
+                              <h3 className="text-2xl font-oswald font-normal tracking-wide leading-tight" style={{color: '#11100f'}}>
+                                {litter.name}
+                              </h3>
+                              <div className="flex justify-center md:justify-start">
+                                <span 
+                                  className="px-3 py-1 rounded-full text-xs font-medium shadow-sm"
+                                  style={{backgroundColor: '#f0e6d3', color: '#8b6914'}}
+                                >
+                                  Expected
+                                </span>
+                              </div>
+                            </div>
+
+                            <div className="space-y-1 text-sm">
+                              <p className="font-source-sans" style={{color: '#4b4b4b'}}>
+                                <span className="font-semibold">Expected:</span> {litter.description?.replace('Expected ', '') || litter.readyDate}
+                              </p>
+                              <p className="font-source-sans" style={{color: '#4b4b4b'}}>
+                                <span className="font-semibold">Colors:</span> {litter.available}
+                              </p>
+                            </div>
+                          </div>
+
+                          <div className="mt-4 space-y-2">
+                            <Link href="/puppy-application" className="w-full block">
+                              <Button 
+                                className="font-montserrat font-medium text-xs h-auto py-2 px-3 rounded-lg w-full shadow-sm hover:shadow-md transition-all duration-300"
+                                style={{backgroundColor: '#6d761d', color: '#fefefe'}}
+                                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#8b9123'}
+                                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#6d761d'}
+                              >
+                                Request a Puppy
+                              </Button>
+                            </Link>
+                          </div>
+                        </div>
+
+                        {/* Second Photo */}
+                        <div className="flex justify-center">
+                          <img loading="lazy" 
+                            src={litter.image2}
+                            alt={`${litter.dam} - dam`}
+                            className="w-full aspect-square object-cover rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
+                            onClick={() => openImagePopup({src: litter.image2, name: litter.dam})}
+                          />
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            ) : (
+              <Card className="overflow-hidden">
+                <CardContent className="p-8 text-center">
+                  <p className="text-base font-source-sans mb-6" style={{color: '#4b4b4b'}}>
+                    Upcoming litter announcements coming soon. Submit an application to join our wait list for future litters.
+                  </p>
+                  <Link href="/puppy-application">
+                    <Button 
+                      className="font-montserrat font-medium text-xs h-auto py-2.5 px-6 rounded-lg shadow-sm hover:shadow-md transition-all duration-300"
+                      style={{backgroundColor: '#6d761d', color: '#fefefe'}}
+                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#8b9123'}
+                      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#6d761d'}
+                    >
+                      Request a Puppy
+                    </Button>
+                  </Link>
+                </CardContent>
+              </Card>
+            )}
+          </div>
+
+          {/* Select Litters Section */}
           <div className="text-center mb-8">
             <h2 className="text-4xl md:text-5xl font-oswald font-normal tracking-wide" style={{color: '#11100f'}}>
               SELECT LITTERS
@@ -669,91 +759,6 @@ export default function Puppies() {
               </Card>
             ))}
           </div>
-          )}
-
-          {/* Upcoming Litters Section */}
-          {upcomingLitters.length > 0 && (
-            <>
-              <div className="text-center mb-8 mt-16">
-                <h2 className="text-4xl md:text-5xl font-oswald font-normal tracking-wide" style={{color: '#11100f'}}>
-                  UPCOMING LITTERS
-                </h2>
-                <p className="text-lg font-source-sans mt-6 max-w-4xl mx-auto" style={{color: '#4b4b4b'}}>
-                  These litters are expected soon. Join our wait list to be notified when puppies become available.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 lg:grid-cols-1 gap-8 mb-12">
-                {upcomingLitters.map((litter, index) => (
-                  <Card key={index} className="overflow-hidden">
-                    <CardContent className="p-8">
-                      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-                        {/* First Photo */}
-                        <div className="flex justify-center">
-                          <img loading="lazy" 
-                            src={litter.image}
-                            alt={`${litter.sire} - sire`}
-                            className="w-full aspect-square object-cover rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
-                            onClick={() => openImagePopup({src: litter.image, name: litter.sire})}
-                          />
-                        </div>
-
-                        {/* Info in Middle */}
-                        <div className="text-center md:text-left px-2 h-full flex flex-col justify-between">
-                          <div className="space-y-3">
-                            <div className="space-y-2">
-                              <h3 className="text-2xl font-oswald font-normal tracking-wide leading-tight" style={{color: '#11100f'}}>
-                                {litter.name}
-                              </h3>
-                              <div className="flex justify-center md:justify-start">
-                                <span 
-                                  className="px-3 py-1 rounded-full text-xs font-medium shadow-sm"
-                                  style={{backgroundColor: '#f0e6d3', color: '#8b6914'}}
-                                >
-                                  Expected
-                                </span>
-                              </div>
-                            </div>
-
-                            <div className="space-y-1 text-sm">
-                              <p className="font-source-sans" style={{color: '#4b4b4b'}}>
-                                <span className="font-semibold">Expected:</span> {litter.description?.replace('Expected ', '') || litter.readyDate}
-                              </p>
-                              <p className="font-source-sans" style={{color: '#4b4b4b'}}>
-                                <span className="font-semibold">Colors:</span> {litter.available}
-                              </p>
-                            </div>
-                          </div>
-
-                          <div className="mt-4 space-y-2">
-                            <Link href="/puppy-application" className="w-full block">
-                              <Button 
-                                className="font-montserrat font-medium text-xs h-auto py-2 px-3 rounded-lg w-full shadow-sm hover:shadow-md transition-all duration-300"
-                                style={{backgroundColor: '#6d761d', color: '#fefefe'}}
-                                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#8b9123'}
-                                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#6d761d'}
-                              >
-                                Request a Puppy
-                              </Button>
-                            </Link>
-                          </div>
-                        </div>
-
-                        {/* Second Photo */}
-                        <div className="flex justify-center">
-                          <img loading="lazy" 
-                            src={litter.image2}
-                            alt={`${litter.dam} - dam`}
-                            className="w-full aspect-square object-cover rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
-                            onClick={() => openImagePopup({src: litter.image2, name: litter.dam})}
-                          />
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </>
           )}
 
         </div>

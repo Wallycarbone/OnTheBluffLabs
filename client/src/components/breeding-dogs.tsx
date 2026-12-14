@@ -101,6 +101,7 @@ import nancyDrewPedigreeImage from "@assets/0_Nancy_Drew_Pedigree_1791930528916.
 import pennyImage from "@assets/penny-portrait.webp";
 import pennyPedigreeImage from "@assets/penny-pedigree.webp";
 import felicityImage from "@assets/felicity-portrait.webp";
+import felicityPedigreeImage from "@assets/felicity-pedigree.webp";
 import aubreyImage from "@assets/Aubrey_1776197501201.png";
 import aubreyOfficialPedigreeImage from "@assets/Aubrey's_pedigree_1776197573598.png";
 import honeyOfficialPedigreeImage from "@assets/Honey's_Pedigree_1772305988592.png";
@@ -1964,7 +1965,7 @@ export default function BreedingDogs() {
 
     pedigrees["Felicity"] = {
       name: "Felicity",
-      formalName: "On The Bluff's Felicity",
+      formalName: "On The Bluff's Felicity Wishes",
       titles: [],
       image: felicityImage,
       sire: {
@@ -2240,11 +2241,12 @@ export default function BreedingDogs() {
     },
     {
       name: "Felicity",
-      formalName: "On The Bluff's Felicity",
+      formalName: "On The Bluff's Felicity Wishes",
       gender: "Female",
       color: "Black",
       age: "Breeding Female",
       image: felicityImage,
+      pedigreeImage: felicityPedigreeImage,
       description: "Felicity is a striking black dame with a glossy coat, warm expressive eyes, and classic English Labrador structure. Poised and affectionate by nature, she combines a calm, devoted temperament with substantial build and produces confident, loving puppies.",
     },
   ];
