@@ -57,6 +57,7 @@ import aureliaImage from "@assets/Aurelia_1769703737590.png";
 import grizzlySnowImage from "@assets/Grizzly_1769703945105.png";
 import honeyImage from "@assets/Honey_Portrait_Square_1772315498967.png";
 import auntPollyImage from "@assets/Aunt Polly_1762634872039.png";
+import pennyImage from "@assets/penny-portrait.webp";
 
 // Puppy images for Moon & Foxxy litter
 import mrPeacockImage from "@assets/Mr. Peacock_1753621328199.png";
@@ -393,6 +394,19 @@ export default function Puppies() {
       readyDate: "February 2027",
       image: booRadleyImage,
       image2: auntPollyImage,
+      status: "Upcoming",
+      description: "Expected December 2026"
+    },
+    {
+      name: "Dodger & Penny",
+      sire: "Dodger",
+      dam: "Penny",
+      birthDate: "Due December 2026",
+      puppiesCount: "TBD",
+      available: "Yellow and Black",
+      readyDate: "February 2027",
+      image: dodgerImage,
+      image2: pennyImage,
       status: "Upcoming",
       description: "Expected December 2026"
     },
