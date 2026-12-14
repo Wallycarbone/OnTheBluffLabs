@@ -307,8 +307,8 @@ export default function Puppies() {
   ];
 
   const honeyDodgerPuppyImages = [
-    { image: honeyDodgerBlingBonesImage, name: "Mr. Bling Bones" },
-    { image: honeyDodgerFlagsImage, name: "Mr. Flags" }
+    { image: honeyDodgerBlingBonesImage, name: "Milo" },
+    { image: honeyDodgerFlagsImage, name: "Duke" }
   ];
 
   const booPiperPuppyImages = [
