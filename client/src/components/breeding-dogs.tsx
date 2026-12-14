@@ -2556,31 +2556,19 @@ export default function BreedingDogs() {
             ) : dog.name === "Penny" ? (
               <div className="text-center">
                 <p className="text-sm text-warm-gray leading-relaxed">
-                  Daughter of <button
+                  Descended from 2004 Westminster Best of Breed <button
                     type="button"
                     className="text-golden underline hover:text-golden/80 font-medium"
                     onClick={() => {
                       setSelectedImage({
-                        src: booRadleyImage,
-                        name: "On The Bluff's Mr. Boo Radley"
+                        src: martingaleImage,
+                        name: "Lubberline's Martingale"
                       });
                       setIsImagePopupOpen(true);
                     }}
                   >
-                    Boo Radley
-                  </button> and <button
-                    type="button"
-                    className="text-golden underline hover:text-golden/80 font-medium"
-                    onClick={() => {
-                      setSelectedImage({
-                        src: auntPollyImage,
-                        name: "On The Bluff's Aunt Polly"
-                      });
-                      setIsImagePopupOpen(true);
-                    }}
-                  >
-                    Aunt Polly
-                  </button>, with Mark Twain and Heartlands Storm Trooper lineage
+                    Lubberline's Martingale
+                  </button>
                 </p>
               </div>
             ) : dog.name === "Genly" ? (
