@@ -56,6 +56,7 @@ import akadiaImage from "@assets/Akadia_1768358230762.png";
 import aureliaImage from "@assets/Aurelia_1769703737590.png";
 import grizzlySnowImage from "@assets/Grizzly_1769703945105.png";
 import honeyImage from "@assets/Honey_Portrait_Square_1772315498967.png";
+import auntPollyImage from "@assets/Aunt Polly_1762634872039.png";
 
 // Puppy images for Moon & Foxxy litter
 import mrPeacockImage from "@assets/Mr. Peacock_1753621328199.png";
@@ -381,6 +382,19 @@ export default function Puppies() {
       puppyImages: judgeNancyPuppyImages,
       status: "Ready",
       description: "Birth Date: October 19, 2026"
+    },
+    {
+      name: "Boo Radley & Aunt Polly",
+      sire: "Boo Radley",
+      dam: "Aunt Polly",
+      birthDate: "Due December 2026",
+      puppiesCount: "TBD",
+      available: "Yellow",
+      readyDate: "February 2027",
+      image: booRadleyImage,
+      image2: auntPollyImage,
+      status: "Upcoming",
+      description: "Expected December 2026"
     },
   ];
 
