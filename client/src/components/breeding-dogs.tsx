@@ -98,6 +98,7 @@ import genlyImage from "@assets/genly_portrait.png";
 import genlyPedigreeImage from "@assets/genly_pedigree.png";
 import nancyDrewImage from "@assets/nancy-drew-portrait.webp";
 import nancyDrewPedigreeImage from "@assets/0_Nancy_Drew_Pedigree_1791930528916.jpg";
+import pennyImage from "@assets/penny-portrait.webp";
 import aubreyImage from "@assets/Aubrey_1776197501201.png";
 import aubreyOfficialPedigreeImage from "@assets/Aubrey's_pedigree_1776197573598.png";
 import honeyOfficialPedigreeImage from "@assets/Honey's_Pedigree_1772305988592.png";
@@ -2139,6 +2140,16 @@ export default function BreedingDogs() {
       pedigreeImage: nancyDrewPedigreeImage,
       description: "Nancy Drew is a striking yellow dame with an especially blocky head for a female and a strong, athletic build. Her stunning spirit coat complements her substantial structure, giving her a distinctive beauty that brings together the strength and classic Labrador look we love in our girls.",
     },
+    {
+      name: "Penny",
+      formalName: "On The Bluff's Penny",
+      gender: "Female",
+      color: "Yellow",
+      age: "Breeding Female",
+      image: pennyImage,
+      hasPedigree: false,
+      description: "Penny is a sweet yellow dame with a warm, gentle expression and an affectionate, loving nature. Devoted and people-focused by temperament, she brings a calm, caring presence to every moment and passes her tender, loving personality on to her puppies.",
+    },
   ];
 
   const renderDogCard = (dog: any, index: number) => (
@@ -2160,6 +2171,7 @@ export default function BreedingDogs() {
         
         <div className="space-y-4">
           {/* Pedigree Highlight */}
+          {dog.hasPedigree !== false && (
           <div className="bg-gray-50 rounded p-4">
             <div className="text-center mb-3">
               <h4 className="font-oswald font-medium text-sm" style={{color: '#11100f'}}>
@@ -2565,11 +2577,13 @@ export default function BreedingDogs() {
               </div>
             )}
           </div>
+          )}
         
         <p className="text-warm-gray mb-6 leading-relaxed">
           {dog.description}
         </p>
           
+          {dog.hasPedigree !== false && (
           <div className="space-y-3">
             <Button 
               onClick={() => openPedigreePopup(dog)}
@@ -2588,6 +2602,7 @@ export default function BreedingDogs() {
             </Button>
             
           </div>
+          )}
         </div>
       </CardContent>
     </Card>
