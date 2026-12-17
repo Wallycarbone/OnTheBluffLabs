@@ -343,6 +343,20 @@ export default function Puppies() {
       description: "Birth Date: October 3, 2026"
     },
     {
+      name: "Boo Radley & Queen Boudica",
+      sire: "Boo Radley",
+      dam: "Queen Boudica",
+      birthDate: "August 7, 2025",
+      puppiesCount: "TBD",
+      available: "Yellow Male with Master's Degree",
+      readyDate: "October 2025",
+      image: booRadleyImage,
+      image2: queenBoudicaImage,
+      puppyImages: booQueenPuppyImages,
+      status: "Upcoming",
+      description: "Born August 7, 2025"
+    },
+    {
       name: "Boo Radley & Akadia",
       sire: "Boo Radley",
       dam: "Akadia",
